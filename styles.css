@@ -41,7 +41,9 @@ section {
 #recipe-card img {
     border-radius: 12px;
     display: block;
-    margin: 0 auto;
+    width: 100%;
+    padding-bottom: 1rem;
+
 }
 
 #recipe-card h1 {
@@ -55,6 +57,7 @@ section {
     font-weight: 400;
     font-size: 14px;
     margin-top: 0;
+    color: var(--stone600);
 }
 
 #prep-time {
@@ -71,7 +74,7 @@ section {
 span {
     font-family: var(--outfit);
     color: var(--stone600);
-    font-weight: 600;
+    font-weight: 700;
 }
 
 #prep-time ul {
@@ -80,14 +83,107 @@ span {
 
 #prep-time li {
     color: var(--stone600);
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.7rem;
     padding-left: 1rem;
+    font-family: var(--outfit);
+}
+
+#prep-time li::marker {
+    color: var(--rose800);
+    font-weight: 600; 
+
+}
+
+#ingredients {
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--stone150);
 }
 
 #ingredients h2 {
     color: var(--brown800);
     font-family: var(--young-serif);
     font-weight: 400;
-
 }
+
+#ingredients ul {
+    padding-left: 1.4rem;
+}
+
+#ingredients li {
+    color: var(--stone600);
+    font-family: var(--outfit);
+    font-weight: 400;
+    margin-bottom: 0.7rem;
+    padding-left: 1rem;
+}
+
+#ingredients li::marker {
+    color: var(--brown800);
+    font-weight: 600; 
+}
+
+#instructions {
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--stone150);
+}
+
+#instructions h2 {
+    color: var(--brown800);
+    font-family: var(--young-serif);
+    font-weight: 400;
+}
+
+#instructions ol {
+    padding-left: 1.4em;
+}
+
+#instructions li {
+    color: var(--stone600);
+    font-family: var(--outfit);
+    font-weight: 400;
+    margin-bottom: 0.7rem;
+    padding-left: 1rem;
+}
+
+#instructions li::marker {
+    color: var(--brown800);
+    font-weight: 600; 
+}
+
+#nutrition h2 {
+    color: var(--brown800);
+    font-family: var(--young-serif);
+    font-weight: 400;
+    margin-bottom: 1rem;
+}
+
+#nutrition > p {
+    font-family: var(--outfit);
+    font-weight: 400;
+    margin-top: 0;
+    color: var(--stone600);
+}
+
+#nutrition {
+    font-family: var(--outfit);
+}
+
+#nutrition table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#nutrition td {
+    padding: 0.75rem 0;
+    border-bottom: 2px solid var(--stone150);
+    font-weight: 400;
+    color: var(--stone600);
+}
+
+#nutrition .val {
+    color: var(--brown800);
+    font-weight: 700;
+}
+
+
 
