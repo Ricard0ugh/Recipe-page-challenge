@@ -17,4 +17,77 @@
 
 body {
     background-color: var(--stone100);
+    margin: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 6rem;
+    width: 100%;
 }
+
+section {
+    margin: 3rem 0;
+}
+
+#recipe-card {
+    background-color: var(--white);
+    border-radius: 20px;
+    padding: 2rem;
+    max-width: 72ch;
+}
+
+#recipe-card img {
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto;
+}
+
+#recipe-card h1 {
+    font-family: var(--young-serif);
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+}
+
+#recipe-card > p {
+    font-family: var(--outfit);
+    font-weight: 400;
+    font-size: 14px;
+    margin-top: 0;
+}
+
+#prep-time {
+    background-color: var(--rose50);
+    padding: 0.5rem 2rem;
+}
+
+#prep-time h2 {
+    font-family: var(--outfit);
+    color: var(--rose800);
+    font-size: 1.2rem;
+}
+
+span {
+    font-family: var(--outfit);
+    color: var(--stone600);
+    font-weight: 600;
+}
+
+#prep-time ul {
+    padding-left: 1.4rem;
+}
+
+#prep-time li {
+    color: var(--stone600);
+    margin-bottom: 0.5rem;
+    padding-left: 1rem;
+}
+
+#ingredients h2 {
+    color: var(--brown800);
+    font-family: var(--young-serif);
+    font-weight: 400;
+
+}
+
